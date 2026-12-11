@@ -33,10 +33,10 @@ function AppShell() {
 
   if (loading) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-[#0B3B78] text-white">
+      <div className="flex min-h-screen items-center justify-center bg-slate-50 text-slate-700">
         <div className="text-center">
-          <div className="mx-auto mb-3 h-11 w-11 animate-spin rounded-full border-4 border-amber-400 border-t-transparent" />
-          <p className="text-sm font-bold tracking-wide text-amber-200">Loading School Portal...</p>
+          <div className="mx-auto mb-3 h-10 w-10 animate-spin rounded-full border-4 border-[#0B2D5B] border-t-amber-500" />
+          <p className="text-sm font-semibold text-[#0B2D5B]">Loading School Portal...</p>
         </div>
       </div>
     );
